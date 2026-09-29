@@ -1,0 +1,13 @@
+# >>> chamba - managed, do not edit between the markers
+# What each pane tool keeps on this machine alone. chamba writes this block at every start.
+specs/*/.specs/reader-state.json
+specs/*/.specs/pending-annotations.json
+specs/*/.specs/user-feedback*.json
+specs/*/.specs/user-feedback-assets/
+reviews/*/.reviews/baseline.next/
+reviews/*/.reviews/baseline.gone/
+reviews/*/.reviews/baseline/diff.patch
+reviews/*/.reviews/baseline/blobs/
+reviews/*/.reviews/pending.json
+reviews/*/.reviews/reader-state.json
+# <<< chamba
